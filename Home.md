@@ -8,7 +8,7 @@
 
 #### b. 选题规则
 
-仓库根目录以需要汉化的漫画的网站域名 (如目前的 turnoff.us 站点) 为一级目录。一级目录下，以该站点所选漫画名创建同名的二级目录，命名规格为上述 a. 点。最后在该二级目录目录下创建选题 .md 文件。模板如根目录的 [select.txt](https://github.com/LCTT/comic/blob/master/select.txt)。替换其中的图片链接即可。
+仓库根目录以需要汉化的漫画的网站域名 (如目前的 turnoff.us 站点) 为一级目录。一级目录下，以该站点所选漫画名创建同名的二级目录，命名规格为上述 a. 点。最后在该二级目录目录下创建选题 .md 文件。模板如根目录的 [select.txt](https://github.com/LCTT/comic/blob/master/select.txt)。替换其中的选题名称、图片链接等相关信息即可。
 
 #### c. 汉化要求
 
