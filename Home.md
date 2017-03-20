@@ -18,6 +18,6 @@
 
 ![信息添加示例](https://github.com/LCTT/comic/blob/master/turnoff.us/depressed-developer-series/depressed-developer.png)
 
-汉化完成之后，将图片放到对应的二级目录。想主仓库发起 PR，等待合并即可。
+汉化完成之后，将图片拉到 [TinyPNG](https://tinypng.com/) 进行图像压缩，最后放到对应的二级目录。想主仓库发起 PR，等待合并即可。
 
 
